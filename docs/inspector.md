@@ -370,7 +370,7 @@ Deletion removes retained evidence. Turning capture off or uninstalling Tenet do
 
 ## Verify the inspector offline
 
-Developer checkout only. Use installed frozen dependencies, Bun 1.3.14+ and Node 22.19+ or 24 for the pinned Pi checks. Use the [isolated validation shell](../CONTRIBUTING.md#check-a-change). From the repository root:
+Developer checkout only. Use installed frozen dependencies, Bun 1.5.0+ and Node 22.19+ or 24 for the pinned Pi checks. Use the [isolated validation shell](../CONTRIBUTING.md#check-a-change). From the repository root:
 
 ```sh
 bunx playwright install chromium

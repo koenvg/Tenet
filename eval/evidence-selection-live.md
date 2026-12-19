@@ -6,7 +6,7 @@ This campaign observes provider replies, request-wall latency, and returned usag
 
 ## Check readiness offline
 
-1. Complete [development setup](../CONTRIBUTING.md#set-up). Use Bun 1.3.14+ and Node 22.19+ for checkout validation. Remove real credentials from the validation environment.
+1. Complete [development setup](../CONTRIBUTING.md#set-up). Use Bun 1.5.0+ and Node 22.19+ for checkout validation. Remove real credentials from the validation environment.
 2. From the repository root, run the injected-response checks:
 
    ```sh

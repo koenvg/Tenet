@@ -4,7 +4,7 @@ Use this experimental developer-checkout prototype to test Tenet's MCP hook exch
 
 ## Run the local check
 
-You need the locked checkout dependencies, Bun 1.3.14+ and Node 22.19+. Complete the [development setup](../CONTRIBUTING.md#set-up) first. No enterprise account, provider key, browser or model server is needed for this focused check.
+You need the locked checkout dependencies, Bun 1.5.0+ and Node 22.19+. Complete the [development setup](../CONTRIBUTING.md#set-up) first. No enterprise account, provider key, browser or model server is needed for this focused check.
 
 The check creates a private temporary process home, uses synthetic policy and a scripted judge, disables local capture and removes its temporary files after the worker exits. It makes no evaluator requests and starts no network listener. Build output remains in the checkout. Do not run this alongside another build in the same worktree.
 

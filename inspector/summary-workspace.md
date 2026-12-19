@@ -4,7 +4,7 @@ Use this developer-checkout reference to build the shared React summary library 
 
 ## Build the library and plugin
 
-Use Bun 1.3.14+, Node 22.19+, the [locked development dependencies](../CONTRIBUTING.md#set-up) and an installed BB CLI for plugin builds. Keep `TYPESAFE_API_KEY` unset for offline checks. Do not use real archives in previews. Recorded rule text and commands or paths can contain secrets even when the summary excludes evidence.
+Use Bun 1.5.0+, Node 22.19+, the [locked development dependencies](../CONTRIBUTING.md#set-up) and an installed BB CLI for plugin builds. Keep `TYPESAFE_API_KEY` unset for offline checks. Do not use real archives in previews. Recorded rule text and commands or paths can contain secrets even when the summary excludes evidence.
 
 1. From the repository root, build both local outputs:
 

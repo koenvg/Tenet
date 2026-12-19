@@ -6,7 +6,7 @@ The procedure is implemented offline. Live publication has not run for KVG-5097.
 
 ## Run offline checks first
 
-1. Complete [development setup](../CONTRIBUTING.md#set-up). Use Bun 1.3.14+ and Node 22.19+ for checkout validation.
+1. Complete [development setup](../CONTRIBUTING.md#set-up). Use Bun 1.5.0+ and Node 22.19+ for checkout validation.
 2. From the repository root, run:
 
    ```sh

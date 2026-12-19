@@ -6,7 +6,7 @@ Use only synthetic archives and fixture actions. Never read or copy personal rec
 
 ## Set up and run all three lanes
 
-Use Node 22.19+ for the Pi-backed fixtures and Bun 1.3.14+. SDK-only consumers have a lower Node 22.12+ minimum; that is not the full inspector-test requirement. CI uses Node 22 and Bun 1.4.4.
+Use Node 22.19+ for the Pi-backed fixtures and Bun 1.5.0+. SDK-only consumers have a lower Node 22.12+ minimum; that is not the full inspector-test requirement. CI uses Node 22 and Bun 1.5.0.
 
 1. From the repository root, install locked dependencies and Chromium:
 
@@ -183,7 +183,7 @@ Build the SDK and inspector first, as shown in [the contributor checks](../../CO
 bun test --isolate --max-concurrency=1 --timeout=30000
 ```
 
-On Bun 1.3.14, plain all-file `bun test` can register `node:test` files inside another running test and time out long startup cases. Use the isolated serial command for those cases. Vitest files use `.vitest.ts` and journeys use `.pw.ts` so Bun does not collect them. `bun run typecheck` and `bun run inspector:check` cover static checks.
+Plain all-file `bun test` can register `node:test` files inside another running test and time out long startup cases. Use the isolated serial command for those cases. Vitest files use `.vitest.ts` and journeys use `.pw.ts` so Bun does not collect them. `bun run typecheck` and `bun run inspector:check` cover static checks.
 
 ## Chromium cannot start or a test fails
 

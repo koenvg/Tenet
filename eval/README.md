@@ -82,7 +82,7 @@ For any later result, report agreement with complete-assessment denominators and
 
 ## Check replay offline first
 
-1. Complete [development setup](../CONTRIBUTING.md#set-up). Use Bun 1.3.14+ and Node 22.19+ for the full checkout checks. Keep real evaluator credentials out of the validation environment.
+1. Complete [development setup](../CONTRIBUTING.md#set-up). Use Bun 1.5.0+ and Node 22.19+ for the full checkout checks. Keep real evaluator credentials out of the validation environment.
 2. From the repository root, build the SDK and run the focused scripted tests:
 
    ```sh

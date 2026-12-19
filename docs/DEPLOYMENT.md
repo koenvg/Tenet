@@ -32,7 +32,7 @@ This check uses a disposable local container. It makes no evaluator requests and
 
 ### Check React pages in a browser
 
-This optional checkout check needs Bun 1.3.14+, Node 22+, local dependencies and disposable Chromium. It tests static pages with JavaScript disabled, hydration, keyboard controls, motion preferences and desktop/mobile layout. It makes no evaluator requests.
+This optional checkout check needs Bun 1.5.0+, Node 22+, local dependencies and disposable Chromium. It tests static pages with JavaScript disabled, hydration, keyboard controls, motion preferences and desktop/mobile layout. It makes no evaluator requests.
 
 From the repository root, run:
 

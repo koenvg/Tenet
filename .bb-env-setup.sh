@@ -24,7 +24,7 @@ require_version() {
 }
 
 # Contributor minimums from CONTRIBUTING.md, including the pinned Pi tooling.
-require_version bun 1.3.14 1 3 14
+require_version bun 1.5.0 1 5 0
 require_version node 22.19.0 22 19 0
 
 # Include root development tools. Only Bun's download cache may be shared.
