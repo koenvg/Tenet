@@ -27,8 +27,8 @@ A command-handler test is not a visual Pi TUI run. Browser review of fictional r
 - [Local preflight](local-preflight.md) covers the offline doctor CLI and configuration readiness.
 - [Tool-call gating](tool-gating.md) covers Pi dispatch and one-call approval.
 - [Owner controls](owner-controls.md) covers native commands and the shared owner CLI.
-- [Session rules](session-rules.md) covers the inspector picker, rule details, check pagination, and the separate delegation-review entry. Delegation journeys are separate from the default proof.
-- [Recorded data](recorded-data.md) covers exact evidence, private links, and keyboard return.
+- [Session rules](session-rules.md) covers the inspector picker, rule details, check pagination, keyboard return, and the separate delegation-review entry. Delegation journeys are separate from the default proof.
+- [Recorded data](recorded-data.md) covers exact evidence, private links, and read-only archive preservation.
 - [Operations](operations.md) covers workspace navigation, unknown activity, empty telemetry, and timing/coverage disclosures. Populated runtime journeys are separate.
 
 The SDK has a separate offline [example](../../../../examples/sdk.ts). The BB panel has synthetic preview journeys documented in [Inspector tests](../../../../inspector/tests/README.md). The Claude host remains an unverified prototype. These additional interfaces are not claimed covered by the default proof.
