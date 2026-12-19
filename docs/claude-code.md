@@ -10,7 +10,7 @@ For an existing isolated setup, [read local status](#read-status) or [remove it]
 
 ## Try it in an isolated installation
 
-Use Bun 1.3.14+ and the repository-only [development setup](https://github.com/koenvg/Tenet/blob/main/CONTRIBUTING.md#set-up). Actual-host testing also needs a suitable Claude CLI, isolated settings and harmless local effects. That verification remains blocked; a protocol fixture cannot replace it.
+Use Bun 1.5.0+ and the repository-only [development setup](https://github.com/koenvg/Tenet/blob/main/CONTRIBUTING.md#set-up). Actual-host testing also needs a suitable Claude CLI, isolated settings and harmless local effects. That verification remains blocked; a protocol fixture cannot replace it.
 
 The bridge uses TypeSafe for live assessment. It sends global and project policy text, paths, tool evidence and bounded recent observations, and uses API quota. Source and secrets can remain despite redaction.
 

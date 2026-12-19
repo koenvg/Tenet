@@ -57,7 +57,7 @@ def main():
         parser.error('keep evidence outside the checkout')
     bun, node = shutil.which('bun'), shutil.which('node')
     if not bun or not node:
-        parser.error('Bun 1.3.14+ and Node 22.19+ must be on PATH')
+        parser.error('Bun 1.5.0+ and Node 22.19+ must be on PATH')
     evidence.mkdir(mode=0o700, parents=True)
     scratch = Path(tempfile.mkdtemp(prefix='tenet-verify-', dir='/tmp')).resolve()
     child = None

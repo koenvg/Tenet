@@ -2,7 +2,7 @@
 
 Use `createGuard` from `tenet` to check tool calls in your application. This guide covers the supported compiled SDK in a built checkout. It starts with an offline check, then gives the API and host contracts.
 
-Use Node 22.12+ or Bun 1.3.14+. `SDK_VERSION` is `alpha-1`. Breaking API changes are allowed during alpha.
+Use Node 22.12+ or Bun 1.5.0+. `SDK_VERSION` is `alpha-1`. Breaking API changes are allowed during alpha.
 
 Import only `tenet`, not `src/`, runtime classes, queues or recording readers. Claude Code remains an unverified prototype.
 
@@ -70,7 +70,7 @@ It uses temporary paths and an injected judge, with no production credential. Th
 
 Run validation with a disposable process `HOME` and provider credentials unset, as in the starting example. A temporary project alone does not isolate automatic global discovery.
 
-1. For a developer checkout, use Bun 1.3.14+ and Node 22.19+. Complete the repository-only [development setup](https://github.com/koenvg/Tenet/blob/main/CONTRIBUTING.md#set-up).
+1. For a developer checkout, use Bun 1.5.0+ and Node 22.19+. Complete the repository-only [development setup](https://github.com/koenvg/Tenet/blob/main/CONTRIBUTING.md#set-up).
 2. From the repository root, run:
 
    ```sh

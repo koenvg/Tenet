@@ -16,7 +16,7 @@ export default function DocsPage() {
 
       <section id="setup" aria-labelledby="setup-title">
         <h2 id="setup-title">Install from a stable checkout</h2>
-        <p>Use the <a href="https://github.com/koenvg/Tenet/blob/main/docs/INSTALL.md">stable-checkout installation guide</a> for the supported Pi owner path. It needs Git, repository access, Node 22.19+, Bun 1.3.14+ and a separate Pi 1.5.0 installation.</p>
+        <p>Use the <a href="https://github.com/koenvg/Tenet/blob/main/docs/INSTALL.md">stable-checkout installation guide</a> for the supported Pi owner path. It needs Git, repository access, Node 22.19+, Bun 1.5.0+ and a separate Pi 1.5.0 installation.</p>
         <p>Choose a verified commit, install locked dependencies with Bun, and build the SDK and inspector before registering the persistent checkout with Pi. Keep that directory and its build available.</p>
         <p>Real assessments send policy, paths, tool evidence and bounded recent observations to TypeSafe and use quota. Redaction cannot find every secret in source, commands or rules. Configure <code>TYPESAFE_API_KEY</code> through your secret manager, not in policy or chat.</p>
         <p>After installation, run this supported offline check in the shell the next Pi process will inherit. Replace both paths:</p>

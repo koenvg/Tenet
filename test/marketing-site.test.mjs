@@ -267,7 +267,7 @@ test("owner setup uses the stable checkout and its offline compiled doctor", () 
   expect(setup).toBeDefined();
   for (const text of [
     "supported Pi owner path", "docs/INSTALL.md", "Node 22.19+",
-    "Bun 1.3.14+", "separate Pi 1.5.0 installation", "install locked dependencies with Bun",
+    "Bun 1.5.0+", "separate Pi 1.5.0 installation", "install locked dependencies with Bun",
     "build the SDK and inspector", "persistent checkout",
     "supported offline check", "Replace both paths", "No global <code>tenet</code> command is installed",
     "local prerequisites are valid, not verified hooks or provider connectivity",

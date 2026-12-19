@@ -24,7 +24,7 @@ Prerequisites are an existing checkout with its locked dependencies and the runt
 4. Run focused lint:
 
    ```sh
-   ./node_modules/.bin/oxlint --deny-warnings src/monitoring test/monitoring-adapter.test.ts test/fixtures/monitoring
+   bun lint --no-script --deny-warnings src/monitoring test/monitoring-adapter.test.ts test/fixtures/monitoring
    ```
 
 Each command must exit zero. The test command reports passing tests and no failures. The compile-only consumer never executes.

@@ -8,7 +8,7 @@ Before creating or editing documentation, read and follow [the writing guide](do
 
 ## Set up
 
-Use this developer checkout to change Tenet and run offline checks. Use Bun 1.3.14+ and Node 22.19+ with pinned Pi 1.5.0. SDK-only consumers support Node 22.12+.
+Use this developer checkout to change Tenet and run offline checks. Use Bun 1.5.0+ and Node 22.19+ with pinned Pi 1.5.0. SDK-only consumers support Node 22.12+.
 
 1. From the repository root, install the locked application and BB plugin dependencies:
 
@@ -179,7 +179,7 @@ Unloading removes observation and enforcement. There is no live-mode mock fallba
 
 - Missing SDK output, inspector assets or website pages: run the complete offline lane so prerequisite builds finish before tests.
 - Chromium cannot start: install Chromium and, on Linux, its system libraries. Pass the existing absolute executable-cache directory to the runner.
-- Startup tests time out with plain `bun test`: use `bun run test` inside the clean shell for the required isolation, serial execution and timeout flags. On Bun 1.3.14, the all-file default can register `node:test` files inside another running test.
+- Startup tests time out with plain `bun test`: use `bun run test` inside the clean shell for the required isolation, serial execution and timeout flags. Plain all-file `bun test` can register `node:test` files inside another running test.
 
 ## Keep secrets and live work separate
 

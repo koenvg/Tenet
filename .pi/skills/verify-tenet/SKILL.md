@@ -13,7 +13,7 @@ This skill uses existing pinned-Pi tests and real inspector HTTP with Playwright
 
 ## Launch
 
-1. Complete [checkout setup](../../../CONTRIBUTING.md#set-up). Use Python 3.11+, Bun 1.3.14+, Node 22.19+, locked dependencies, and Playwright Chromium. Dependency and browser installation can download packages.
+1. Complete [checkout setup](../../../CONTRIBUTING.md#set-up). Use Python 3.11+, Bun 1.5.0+, Node 22.19+, locked dependencies, and Playwright Chromium. Dependency and browser installation can download packages.
 2. Work from the repository root. Set the existing executable cache and a new absolute evidence directory outside the checkout:
 
    ```sh

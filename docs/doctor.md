@@ -8,7 +8,7 @@ Doctor does not start Pi or a guard session, execute tools, open approval, watch
 
 ### Run the compiled CLI
 
-First complete the [stable-checkout installation](INSTALL.md), including the SDK and inspector builds. No global `tenet` command is installed. Use Node 22.19+ for the tested Pi path, or Bun 1.3.14+.
+First complete the [stable-checkout installation](INSTALL.md), including the SDK and inspector builds. No global `tenet` command is installed. Use Node 22.19+ for the tested Pi path, or Bun 1.5.0+.
 
 1. Set `TENET_DIR` to your stable installation, then go to your project. Replace both absolute-path placeholders:
 
