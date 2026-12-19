@@ -30,7 +30,7 @@ If the doctor or drive fails, preserve evidence and inspect `commands.log`. Reru
 
 ## Cover populated telemetry separately
 
-When changing runtime rows, filters, timing, or request details, use the synthetic journeys in [operations.pw.ts](../../../../inspector/tests/integration/operations.pw.ts). Follow the [isolated browser test setup](../../../../inspector/tests/README.md) first. From the repository root in that clean shell, build inspector assets, then run:
+When changing runtime rows, filters, timing, or request details, use the synthetic journeys in [operations.pw.ts](../../../../inspector/tests/integration/operations.pw.ts). Follow the [isolated browser test setup](../../../../inspector/tests/README.md) first. From the repository root in that clean shell, run `bun run inspector:build`, then run:
 
 ```sh
 bun x playwright test --config inspector/playwright.config.ts inspector/tests/integration/operations.pw.ts

@@ -134,6 +134,7 @@ test('offline feature verification', async () => {
       assert.deepEqual(operations.requests, []);
       assert.equal(operations.total, 0);
       assert.equal(operations.next, null);
+      assert.deepEqual(operations.issues, ['unavailable']);
       await expect(page.getByRole('heading', { name: 'No retained requests', exact: true })).toBeVisible();
       await expect(page.locator('.op-connection')).toContainText('Current activity is unknown.');
       await expect(page.locator('.op-connection')).toContainText('0 observed runtimes');
@@ -148,6 +149,7 @@ test('offline feature verification', async () => {
       }
       await page.getByText('Coverage and retention', { exact: true }).click();
       await expect(page.locator('.op-coverage')).toContainText('Reader issues unavailable');
+      await expect(page.locator('.op-coverage')).toContainText('Observed local runtimes only. This cannot prove machine-wide completeness or provider connectivity.');
       report.operations = { scope: 'empty telemetry only', response: operations };
       actions.push({ action: 'open Operations, Trend data, and Coverage and retention', result: 'unknown current activity, no retained requests, and 15 intervals without samples' });
       await page.screenshot({ path: join(evidence, 'operations.png'), fullPage: true });
